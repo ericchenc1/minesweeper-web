@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>扫雷 - Minesweeper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>💣 扫雷</h1>
+      <div class="controls">
+        <div class="difficulty">
+          <button class="diff-btn active" data-rows="9" data-cols="9" data-mines="10">初级 9×9</button>
+          <button class="diff-btn" data-rows="16" data-cols="16" data-mines="40">中级 16×16</button>
+          <button class="diff-btn" data-rows="16" data-cols="30" data-mines="99">高级 16×30</button>
+        </div>
+      </div>
+      <div class="status-bar">
+        <div class="counter" id="mine-count">💣 10</div>
+        <button id="reset-btn" title="重新开始">😊</button>
+        <div class="counter" id="timer">⏱️ 0</div>
+      </div>
+    </header>
+    <main>
+      <div id="board"></div>
+    </main>
+    <div id="game-over-overlay" class="hidden">
+      <div class="overlay-content">
+        <h2 id="game-over-text"></h2>
+        <button id="overlay-restart">再来一局</button>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
